@@ -26,39 +26,50 @@ Lead technology strategy, engineering, and operations across a portfolio of heal
 **Languages**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Crust%2Ccpp%2Ccs%2Cphp%2Cbash&perline=8&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Crust%2Ccpp%2Ccs%2Cphp%2Cbash&perline=8&theme=light">
-  <img alt="py, ts, nodejs, rust, cpp, cs, php, bash" src="https://skillicons.dev/icons?i=py%2Cts%2Cnodejs%2Crust%2Ccpp%2Ccs%2Cphp%2Cbash&perline=8&theme=light">
-</picture>
+<a href="https://www.python.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light"><img alt="Python" title="Python" width="48" height="48" src="https://skillicons.dev/icons?i=py&theme=light"></picture></a>&nbsp;
+<a href="https://www.typescriptlang.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light"><img alt="TypeScript" title="TypeScript" width="48" height="48" src="https://skillicons.dev/icons?i=ts&theme=light"></picture></a>&nbsp;
+<a href="https://nodejs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light"><img alt="Node.js" title="Node.js" width="48" height="48" src="https://skillicons.dev/icons?i=nodejs&theme=light"></picture></a>&nbsp;
+<a href="https://www.rust-lang.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust&theme=light"><img alt="Rust" title="Rust" width="48" height="48" src="https://skillicons.dev/icons?i=rust&theme=light"></picture></a>&nbsp;
+<a href="https://isocpp.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp&theme=light"><img alt="C++" title="C++" width="48" height="48" src="https://skillicons.dev/icons?i=cpp&theme=light"></picture></a>&nbsp;
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs&theme=light"><img alt="C#" title="C#" width="48" height="48" src="https://skillicons.dev/icons?i=cs&theme=light"></picture></a>&nbsp;
+<a href="https://www.php.net"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php&theme=light"><img alt="PHP" title="PHP" width="48" height="48" src="https://skillicons.dev/icons?i=php&theme=light"></picture></a>&nbsp;
+<a href="https://www.gnu.org/software/bash/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bash&theme=light"><img alt="Bash" title="Bash" width="48" height="48" src="https://skillicons.dev/icons?i=bash&theme=light"></picture></a>
 </p>
 
 **Cloud and infrastructure**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Ccloudflare%2Cdocker%2Cnginx%2Clinux%2Cgithubactions%2Cgit&perline=8&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Ccloudflare%2Cdocker%2Cnginx%2Clinux%2Cgithubactions%2Cgit&perline=8&theme=light">
-  <img alt="aws, cloudflare, docker, nginx, linux, githubactions, git" src="https://skillicons.dev/icons?i=aws%2Ccloudflare%2Cdocker%2Cnginx%2Clinux%2Cgithubactions%2Cgit&perline=8&theme=light">
-</picture>
+<a href="https://aws.amazon.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light"><img alt="AWS" title="AWS" width="48" height="48" src="https://skillicons.dev/icons?i=aws&theme=light"></picture></a>&nbsp;
+<a href="https://www.cloudflare.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=light"><img alt="Cloudflare" title="Cloudflare" width="48" height="48" src="https://skillicons.dev/icons?i=cloudflare&theme=light"></picture></a>&nbsp;
+<a href="https://www.docker.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light"><img alt="Docker" title="Docker" width="48" height="48" src="https://skillicons.dev/icons?i=docker&theme=light"></picture></a>&nbsp;
+<a href="https://nginx.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nginx&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nginx&theme=light"><img alt="NGINX" title="NGINX" width="48" height="48" src="https://skillicons.dev/icons?i=nginx&theme=light"></picture></a>&nbsp;
+<a href="https://www.kernel.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux&theme=light"><img alt="Linux" title="Linux" width="48" height="48" src="https://skillicons.dev/icons?i=linux&theme=light"></picture></a>&nbsp;
+<a href="https://github.com/features/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions&theme=light"><img alt="GitHub Actions" title="GitHub Actions" width="48" height="48" src="https://skillicons.dev/icons?i=githubactions&theme=light"></picture></a>&nbsp;
+<a href="https://git-scm.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light"><img alt="Git" title="Git" width="48" height="48" src="https://skillicons.dev/icons?i=git&theme=light"></picture></a>
 </p>
 
 **Data and frameworks**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Credis%2Cdjango%2Claravel%2Creact&perline=8&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Credis%2Cdjango%2Claravel%2Creact&perline=8&theme=light">
-  <img alt="postgres, mysql, redis, django, laravel, react" src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Credis%2Cdjango%2Claravel%2Creact&perline=8&theme=light">
-</picture>
+<a href="https://www.postgresql.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light"><img alt="PostgreSQL" title="PostgreSQL" width="48" height="48" src="https://skillicons.dev/icons?i=postgres&theme=light"></picture></a>&nbsp;
+<a href="https://www.mysql.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&theme=light"><img alt="MySQL" title="MySQL" width="48" height="48" src="https://skillicons.dev/icons?i=mysql&theme=light"></picture></a>&nbsp;
+<a href="https://redis.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redis&theme=light"><img alt="Redis" title="Redis" width="48" height="48" src="https://skillicons.dev/icons?i=redis&theme=light"></picture></a>&nbsp;
+<a href="https://www.djangoproject.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=django&theme=light"><img alt="Django" title="Django" width="48" height="48" src="https://skillicons.dev/icons?i=django&theme=light"></picture></a>&nbsp;
+<a href="https://laravel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel&theme=light"><img alt="Laravel" title="Laravel" width="48" height="48" src="https://skillicons.dev/icons?i=laravel&theme=light"></picture></a>&nbsp;
+<a href="https://react.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark"><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light"><img alt="React" title="React" width="48" height="48" src="https://skillicons.dev/icons?i=react&theme=light"></picture></a>
 </p>
 
 **AI**
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ai-light.svg">
-  <img alt="PyTorch, TensorFlow, scikit-learn, Hugging Face, NVIDIA, vLLM, Ollama, Claude, LangChain, Model Context Protocol" src="./assets/ai-light.svg">
-</picture>
+<a href="https://pytorch.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/pytorch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/pytorch-light.svg"><img alt="PyTorch" title="PyTorch" width="48" height="48" src="./assets/ai/pytorch-light.svg"></picture></a>&nbsp;
+<a href="https://www.tensorflow.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/tensorflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/tensorflow-light.svg"><img alt="TensorFlow" title="TensorFlow" width="48" height="48" src="./assets/ai/tensorflow-light.svg"></picture></a>&nbsp;
+<a href="https://scikit-learn.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/scikit-learn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/scikit-learn-light.svg"><img alt="scikit-learn" title="scikit-learn" width="48" height="48" src="./assets/ai/scikit-learn-light.svg"></picture></a>&nbsp;
+<a href="https://huggingface.co"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/huggingface-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/huggingface-light.svg"><img alt="Hugging Face" title="Hugging Face" width="48" height="48" src="./assets/ai/huggingface-light.svg"></picture></a>&nbsp;
+<a href="https://www.nvidia.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/nvidia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/nvidia-light.svg"><img alt="NVIDIA" title="NVIDIA" width="48" height="48" src="./assets/ai/nvidia-light.svg"></picture></a>&nbsp;
+<a href="https://vllm.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/vllm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/vllm-light.svg"><img alt="vLLM" title="vLLM" width="48" height="48" src="./assets/ai/vllm-light.svg"></picture></a>&nbsp;
+<a href="https://ollama.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/ollama-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/ollama-light.svg"><img alt="Ollama" title="Ollama" width="48" height="48" src="./assets/ai/ollama-light.svg"></picture></a>&nbsp;
+<a href="https://claude.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/claude-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/claude-light.svg"><img alt="Claude" title="Claude" width="48" height="48" src="./assets/ai/claude-light.svg"></picture></a>&nbsp;
+<a href="https://www.langchain.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/langchain-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/langchain-light.svg"><img alt="LangChain" title="LangChain" width="48" height="48" src="./assets/ai/langchain-light.svg"></picture></a>&nbsp;
+<a href="https://modelcontextprotocol.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai/mcp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/ai/mcp-light.svg"><img alt="Model Context Protocol" title="Model Context Protocol" width="48" height="48" src="./assets/ai/mcp-light.svg"></picture></a>
 </p>
